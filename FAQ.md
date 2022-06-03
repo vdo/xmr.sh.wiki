@@ -1,4 +1,4 @@
-## Whats the motivation of this project?
+## What's the motivation of this project?
 This project aims to:
 
 * Make it easier for non experienced users to run a Monero node on VPS or dedicated hardware with safe default settings, asking as less questions as possible.
