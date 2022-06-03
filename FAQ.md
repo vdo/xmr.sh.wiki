@@ -1,5 +1,5 @@
 ## Whats the motivation of this project?
-This project aims to wants to:
+This project aims to:
 
 * Make it easier for non experienced users to run a Monero node on VPS or dedicated hardware with safe default settings, asking as less questions as possible.
 * Allow technical users to bootstrap a node faster for production or development purposes, allowing web apps usage with CORS headers, etc.
@@ -15,6 +15,6 @@ In general, it's a bad practice to pipe or execute a third party script with sud
 
 ## How is it different from PiNode-XMR ?
 
-PiNode-XMR is a great project with a different target, mainly Single board computers like Raspberry Pi and others. It uses a different approaches, like installation on the host using systemd services instead of Docker, a more comprehensive installation process, etc.
+PiNode-XMR is a great project with a different target, mainly Single Board Computers like Raspberry Pi and others. It uses a different approaches, like installation on the host using systemd services instead of Docker, a more comprehensive installation process, etc.
 
 
