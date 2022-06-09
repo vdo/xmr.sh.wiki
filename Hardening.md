@@ -1,0 +1,1 @@
+If you want to go some steps further in securing your node, there's a good guide on hardening docker services [here](https://github.com/monero-project/meta/blob/master/SERVER_SETUP_HARDENING.md)
