@@ -26,4 +26,4 @@ PiNode-XMR is a great project with a different target, mainly Single Board Compu
 Disclaimer: Running a fully automated script and using Docker images is not the most trustworthy way to deploy a node. This project wants to help both experienced and less skilled users to run their own node fast, for casual personal use, experiments and applications with low risk involved. Your funds are safe since you control your wallet, but here be dragons.
 
 In general Docker images built by other trusted community members and upstream project organizations will be used always if available, but always consider your threat model. If you are going to deploy a high risk or production environment, xmr.sh is probably not the best approach!
-Download binaries from trusted origins like getmonero.org, verify signatures and so on. 
+For such scenarios, download binaries from trusted origins like getmonero.org, verify signatures and so on. 
