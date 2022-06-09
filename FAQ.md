@@ -19,4 +19,4 @@ PiNode-XMR is a great project with a different target, mainly Single Board Compu
 
 ## Can you add X feature/project?
 
-* [Open an issue!](https://github.com/vdo/xmr.sh/issues/new/choose) Keep in mind that adding too many projects to the stack would defeat the purpose of this project, but if it makes sense to run along a Monero node, most probably will be added.
+[Open an issue!](https://github.com/vdo/xmr.sh/issues/new/choose) Keep in mind that adding too many projects to the stack would defeat the purpose of this project, but if it makes sense to run along a Monero node, most probably will be added.
