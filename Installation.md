@@ -13,7 +13,7 @@ To proceed you need a fresh server with Linux. The supported distributions are D
 
 ## Installation
 
-To install all dependencies and docker images to start, just run the command in the website xmr.sh.
+To install all dependencies and docker images to start, just run the command in the website [xmr.sh](https://xmr.sh/).
 
 The wizard will ask few simple questions, just the minimum to start the services with sane settings. 
 
