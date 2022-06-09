@@ -4,7 +4,7 @@
 
 - x86_64 or arm64 architecture CPU (AES extensions recommended) 
 - 4GB RAM Minimum (8GB recommended)
-- 150GB SSD or NVMe disk
+- 250GB SSD or NVMe disk (less with pruning enabled)
 
 ### OS
 To proceed you need a fresh server with Linux. The supported distributions are Debian, Ubuntu and Fedora, although it can probably run on any other distribution that has all the requirements pre-installed (curl, git, docker & docker-compose).
