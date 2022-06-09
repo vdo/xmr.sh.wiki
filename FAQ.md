@@ -11,7 +11,6 @@ In general, it's a bad practice to pipe or execute a third party script with sud
 
 * This script is aimed to configure fresh Linux systems, not desktops, so the risk of compromising the system is minimal.
 * It needs sudo permission to install docker automatically.
-* If you are in a production environment, it is recommended to clone the source code and proceed manually.
 
 ## How is it different from PiNode-XMR ?
 
